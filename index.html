@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>1l-hitt.club</title>
+  <title>Landing Game</title>
   <meta http-equiv="Cache-Control" content="no-cache">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta http-equiv="Expires" content="-1">
@@ -11,8 +11,7 @@
   <meta name="description" content="Game">
   <meta name="robots" content="noindex, nofollow">
   <meta name='viewport' content='width=device-width, initial-scale=1' />
-  <script
-    type='text/javascript'>window.ladi_viewport = function (b) { var a = document; b = b ? b : 'innerWidth'; var c = window[b]; var d = true; if (typeof window.ladi_is_desktop == "undefined" || window.ladi_is_desktop == undefined) { window.ladi_is_desktop = !d; } var e = 960; var f = 420; var g = ''; if (!d) { g = "width=" + e + ",user-scalable=no,initial-scale=1.0"; } else { var h = 1; var i = f; if (i != c) { h = c / i; } g = "width=" + i + ",user-scalable=no,initial-scale=" + h + ",minimum-scale=" + h + ",maximum-scale=" + h; } var j = a.getElementById("viewport"); if (!j) { j = a.createElement("meta"); j.id = "viewport"; j.name = "viewport"; a.head.appendChild(j); } j.setAttribute("content", g); }; window.ladi_viewport(); window.ladi_fbq_data = []; window.ladi_fbq = function () { window.ladi_fbq_data.push(arguments); }; window.ladi_ttq_data = []; window.ladi_ttq = function () { window.ladi_ttq_data.push(arguments); };</script>
+
   <meta property="og:title" content="Game" />
   <meta property="og:type" content="website" />
   <meta property="og:description" content="Game" />
@@ -24162,7 +24161,7 @@
     .btnapp {
       background: url(https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/line-btn3-20250721065736-xl5th.png) bottom center no-repeat, url(https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/line-btn3-20250721065736-xl5th.png) top center no-repeat;
       background-size: 60% 1.2px;
-      padding: 0 0 .7rem;
+      padding: 0.5rem;
       margin: 1.5rem 0 1.7rem
     }
 
@@ -26070,29 +26069,37 @@
         <div class="maindlapp active">
           <div class="container text-center">
 
-            <div class="btnapp onappstore">
-              <div class="notemore">Hãy vào link <span class="text-uppercase"></span> <img
+            <div class="btnapp" style="display: flex; flex-direction: column; gap: 5px;">
+              <div class="notemore" style="margin-bottom: 10px;">
+                Hãy vào link
+                <span class="text-uppercase"></span>
+                <img
+                  style="margin-bottom: 5px; margin-left: 6px; margin-right: 6px;"
                   src="https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/icon_check-20250721070419-p10ed.png"
-                  class="icon-check" alt=""> để tải app chính hãng</div>
-              <a class="btnstore CUS2" rel="nofollow" href="https://t51.apk-plus.link/HITCLUB.apk"
-                target="_blank" title="" style="display: none;">
+                  class="icon-check" alt="">
+                để tải app chính hãng
+              </div>
+              <a class="btnstore CUS2" rel="nofollow" href="#"
+                target="_blank" title="" style="margin-bottom: 14px;">
                 <img
                   src="https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/btn-apk-20250721070618-n4o56.png"
                   alt="">
               </a>
-              <a class="btnstore CUS1" rel="nofollow" href="https://apps.apple.com/app/id6751343164"
-                target="_blank" title="" style="display: none;">
+              <a class="btnstore CUS1" rel="nofollow" href="#"
+                target="_blank" title="" style="margin-bottom: 8px;">
                 <img
                   src="https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/btn-appstore-20250721070541-dooeq.png"
                   alt="">
               </a>
-              <div style="display: none;" class="show-andoroid notemore noteipa CUS10">Game trên CH
-                Play đang bảo trì, vui lòng tải file .apk<br><img
+              <div style="display: none; margin-top: 18px;" class="show-andoroid notemore noteipa CUS10">
+                Game trên CH Play đang bảo trì, vui lòng tải file .apk<br>
+                <img
                   src="https://w.ladicdn.com/s250x250/64cc976f5cc41600125c2293/icon-info-20250721070751-c6eon.png"
-                  alt="" width="22"> <a>Hướng dẫn tải apk</a></div>
-
+                  alt="" width="22" style="margin-right: 6px;">
+                <a>Hướng dẫn tải apk</a>
+              </div>
             </div>
-            <div class="btnweb onappstore">
+            <div class="btnweb">
               <a rel="nofollow" href="#" target="_blank" title="Chơi nhanh bản web" class="btnplay"
                 aria-label="Chơi nhanh bản web">
                 <img
@@ -26114,35 +26121,6 @@
       </div>
 
     </article>
-
-    </script>
-    <script>
-
-      window.addEventListener('load', function () {
-        var iosButton = document.querySelector('.CUS1');
-        var androidButton = document.querySelector('.CUS2');
-        var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
-
-        // Check if the device is Android
-        var isAndroid = /Android/.test(navigator.userAgent);
-
-        // Hide both buttons by default
-        if (iosButton) iosButton.style.display = 'none';
-        if (androidButton) androidButton.style.display = 'none';
-
-        // Show the appropriate button based on the device
-        if (isIOS && iosButton) {
-          iosButton.style.display = 'block';
-          // Add class to elements for iOS devices
-        } else if (isAndroid && androidButton) {
-          androidButton.style.display = 'block';
-          // Add class to elements for Android devices
-          document.querySelector('.show-andoroid').style.display = 'block';
-        } else {
-        }
-      });
-
-    </script>
   </div>
 
 </body>
